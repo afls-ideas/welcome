@@ -8,8 +8,22 @@ The repos here accumulate faster than anyone can catalog them, so this page is t
 
 ---
 
+## 🆕 Recently Added
+
+| Repo | Added | Description |
+|------|-------|-------------|
+| [TabNext_Dashboard_Custom_Tab](https://github.com/afls-ideas/TabNext_Dashboard_Custom_Tab) | Dec 2026 | Show a Tableau Next dashboard in the Life Sciences Commercial app (desktop + LSC iPad) by placing the **Tableau Next Dashboard** component on a Lightning App Page exposed as a custom tab. |
+| [LSC-Coworker-Skills](https://github.com/afls-ideas/LSC-Coworker-Skills) | Nov 2026 | AI Skills that teach Agentforce Coworker the Life Sciences Cloud data model (HCPs as Person Accounts, `ProviderAffiliation`, territory-based targets, and more). Copy-and-paste; not yet deployable as metadata. |
+| [Inquiry_Routing_Example](https://github.com/afls-ideas/Inquiry_Routing_Example) | Nov 2026 | Medical Inquiry routing for LSC: a Case assignment rule, an Omni-Channel flow and a custom routing engine, shown side by side (sfdx source, `MIR_` prefix). |
+| [ls-field-react-app](https://github.com/afls-ideas/ls-field-react-app) | Oct 2026 | Field Ledger: React (Vite, TypeScript, Tailwind/shadcn) starter UI Bundle for field-rep calls and sample reporting on the Salesforce platform. |
+| [LSC-Briefings-Advanced](https://github.com/afls-ideas/LSC-Briefings-Advanced) | Oct 2026 | How to set up LSC Briefings with your own content instead of the out-of-the-box account summarization pipeline. |
+| [lsc-visit-comment-compliance-validation](https://github.com/afls-ideas/lsc-visit-comment-compliance-validation) | Jul 2026 | LSC Custom Script that scans the Compliant Visit Note for off-label or non-compliant wording and blocks visit submission, naming the offending phrase. Offline-capable, no Apex. |
+
+---
+
 ## 📑 Categories
 
+- [🆕 Recently Added](#-recently-added)
 - [📱 Lightning Web Components & Mobile UI](#-lightning-web-components--mobile-ui)
 - [🎬 Intelligent Content & Presentations](#-intelligent-content--presentations)
 - [🤖 Agentforce & AI Agents](#-agentforce--ai-agents)
@@ -33,6 +47,7 @@ Reusable LWCs and UI components for the Life Sciences Cloud web and mobile (iPad
 | [medical-insight-signal-map](https://github.com/afls-ideas/medical-insight-signal-map) | Interactive LWC for Agentforce LSC — visualizes Medical Insight relationships as a force-directed graph on iPad. |
 | [AFLS_LocalDB_QueryTool](https://github.com/afls-ideas/AFLS_LocalDB_QueryTool) | Diagnostic Intelligent Content tool to inspect the local SQLite database on the LSC iPad app (45+ objects, SOQL builder). |
 | [LSC-AF-LWC-Inline](https://github.com/afls-ideas/LSC-AF-LWC-Inline) | Example library of Custom Lightning Type + inline LWC pairs for Agentforce output cards (`lightning__AgentforceOutput`) — real live-data queries, dual Web/Mobile rendering, and an Agent Script-deployed test agent to try each one against a live chat. |
+| [ls-field-react-app](https://github.com/afls-ideas/ls-field-react-app) | Field Ledger: React (Vite, TypeScript, Tailwind/shadcn) starter UI Bundle for field-rep calls and sample reporting on the Salesforce platform. |
 
 ## 🎬 Intelligent Content & Presentations
 
@@ -61,6 +76,7 @@ Agentforce agents and agent collections for field sales and medical affairs.
 | [Content-Search-AgentForce](https://github.com/afls-ideas/Content-Search-AgentForce) | Agentforce agent that finds the presentation slide containing the answer (Data 360 hybrid search over OCR'd slide text) and shows it inline on web and the AFLS iPad app. |
 | [Build_HCP_Portal_With_Agentic_Chat](https://github.com/afls-ideas/Build_HCP_Portal_With_Agentic_Chat) | HCP Portal Experience Cloud site with an Agentforce knowledge agent. An HCP asks a question in chat and gets the answer from slide text, with the slide shown as an inline LWC card. |
 | [Commercial_Engagement_Agents_Powerpack](https://github.com/afls-ideas/Commercial_Engagement_Agents_Powerpack) | Field Sales HCP Power Agent: Agentforce employee agent (Agent Script) with account summaries, visit schedule and daily briefing, plus country-specific variants. |
+| [LSC-Coworker-Skills](https://github.com/afls-ideas/LSC-Coworker-Skills) | AI Skills that teach Agentforce Coworker the Life Sciences Cloud data model (HCPs as Person Accounts, `ProviderAffiliation`, territory-based targets, and more). Copy-and-paste; not yet deployable as metadata. |
 
 ## ⚙️ Custom Actions & Extending the Mobile App
 
@@ -102,6 +118,9 @@ Hands-on "how-to" guides, data model references, and configuration walkthroughs.
 | [Leveraging-Financial-Assistance-Data-Model-in-AFLS-Mobile](https://github.com/afls-ideas/Leveraging-Financial-Assistance-Data-Model-in-AFLS-Mobile) | Use the Financial Assistance data model for Co-Pay enrollment and claims/disbursement workflows, including mobile enablement. |
 | [Create_New_Patient](https://github.com/afls-ideas/Create_New_Patient) | Screen flows to create/edit Patient PersonAccounts, bypassing the multi-entity create that generates HealthcareProvider records. |
 | [Email_Template_Sharing](https://github.com/afls-ideas/Email_Template_Sharing) | Trigger-based sharing for `LifeSciEmailTemplate` by Public Group name. |
+| [TabNext_Dashboard_Custom_Tab](https://github.com/afls-ideas/TabNext_Dashboard_Custom_Tab) | Show a Tableau Next dashboard in the Life Sciences Commercial app (desktop + LSC iPad) by placing the **Tableau Next Dashboard** component on a Lightning App Page exposed as a custom tab. |
+| [Inquiry_Routing_Example](https://github.com/afls-ideas/Inquiry_Routing_Example) | Medical Inquiry routing for LSC: a Case assignment rule, an Omni-Channel flow and a custom routing engine, shown side by side (sfdx source, `MIR_` prefix). |
+| [LSC-Briefings-Advanced](https://github.com/afls-ideas/LSC-Briefings-Advanced) | How to set up LSC Briefings with your own content instead of the out-of-the-box account summarization pipeline. |
 
 ## 🛠️ Platform Tooling & Metadata
 
@@ -112,6 +131,7 @@ Utilities and scripts for LSC metadata, caching, and custom scripting.
 | [metadata-cache-gen](https://github.com/afls-ideas/metadata-cache-gen) | Anonymous Apex scripts to generate LSC Mobile metadata cache programmatically. |
 | [skip-validation-metadata-cache-gen](https://github.com/afls-ideas/skip-validation-metadata-cache-gen) | Permission set to skip validations before metadata cache generation. |
 | [lsc-custom-scripts-examples](https://github.com/afls-ideas/lsc-custom-scripts-examples) | LSC Custom Scripts examples for pharma — validation, checklist, and visit action validation scripts. |
+| [lsc-visit-comment-compliance-validation](https://github.com/afls-ideas/lsc-visit-comment-compliance-validation) | LSC Custom Script that scans the Compliant Visit Note for off-label or non-compliant wording and blocks visit submission, naming the offending phrase. Offline-capable, no Apex. |
 
 ## 🧑‍💻 Claude Code & Developer Tooling
 
@@ -124,4 +144,4 @@ Agentic-coding setups and learning repos.
 
 ---
 
-<sub>Index of 39 repositories across the <a href="https://github.com/afls-ideas">afls-ideas</a> account. To add a repo, drop it in the matching category above.</sub>
+<sub>Index of 51 repositories across the <a href="https://github.com/afls-ideas">afls-ideas</a> account. To add a repo, drop it in the matching category above.</sub>
