@@ -71,8 +71,6 @@ Agentforce agents and agent collections for field sales and medical affairs.
 | [Power_Agent_ADLC](https://github.com/afls-ideas/Power_Agent_ADLC) | Field Sales HCP Power Agent — Agentforce employee agent on the Atlas Reasoning Engine (Agent Script), with 10 country-specific variants. Desktop + mobile SDK. |
 | [AgentForce-Field-Voice-POC](https://github.com/afls-ideas/AgentForce-Field-Voice-POC) | Agentforce Employee Agent with Agentforce Voice for the Salesforce Mobile app — a hands-free Life Sciences Cloud assistant (Agent Script) for visits, account summaries, affiliations, products detailed, events and more, with an English and a French agent. Includes a PRD. |
 | [Context-Aware-Agent](https://github.com/afls-ideas/Context-Aware-Agent) | Agentforce employee agent for field reps that starts from the iPad page context (record, object, page type, territory). Shows how to read the context variables from Agent Script and Apex. |
-| [Field_Medical_AgentForce_Starter](https://github.com/afls-ideas/Field_Medical_AgentForce_Starter) | Field Medical Agentforce Starter Kit. |
-| [life-sciences-agency-agents](https://github.com/afls-ideas/life-sciences-agency-agents) | A collection of specialized AI agents for a virtual life sciences company, built for Claude Code and other agentic coding tools. |
 | [Content-Search-AgentForce](https://github.com/afls-ideas/Content-Search-AgentForce) | Agentforce agent that finds the presentation slide containing the answer (Data 360 hybrid search over OCR'd slide text) and shows it inline on web and the AFLS iPad app. |
 | [Build_HCP_Portal_With_Agentic_Chat](https://github.com/afls-ideas/Build_HCP_Portal_With_Agentic_Chat) | HCP Portal Experience Cloud site with an Agentforce knowledge agent. An HCP asks a question in chat and gets the answer from slide text, with the slide shown as an inline LWC card. |
 | [Commercial_Engagement_Agents_Powerpack](https://github.com/afls-ideas/Commercial_Engagement_Agents_Powerpack) | Field Sales HCP Power Agent: Agentforce employee agent (Agent Script) with account summaries, visit schedule and daily briefing, plus country-specific variants. |
@@ -110,7 +108,6 @@ Hands-on "how-to" guides, data model references, and configuration walkthroughs.
 | [How-to-setup-Consent](https://github.com/afls-ideas/How-to-setup-Consent) | Set up Consent Management — data model, sharing rules, and country-based channel visibility. |
 | [eppv-provider-engagement-compliance](https://github.com/afls-ideas/eppv-provider-engagement-compliance) | Provider Engagement Compliance (EPPV/MID) demo for Agentforce Life Sciences: setup guide, flows, and a custom LWC cycle matrix report. |
 | [Learn-Consent-Management](https://github.com/afls-ideas/Learn-Consent-Management) | Consent Management setup guide with data model diagrams, real-world scenarios, and Apex data load scripts. |
-| [Learn-Events_262](https://github.com/afls-ideas/Learn-Events_262) | Events Management demo (262 release) — Immunexis Dinner Event config, OMCC, FlexiPage, workflow path/actions, and data model reference. |
 | [Learn_SearchBeforeCreate](https://github.com/afls-ideas/Learn_SearchBeforeCreate) | LWC + Apex tool to diagnose why a user cannot find an account in LSC Search Before Create. |
 | [learn-data-change-request](https://github.com/afls-ideas/learn-data-change-request) | Data Change Request (DCR) setup guide — how data changes are submitted, validated, and implemented across LSC. |
 | [Multi-Country-Brand-Setup](https://github.com/afls-ideas/Multi-Country-Brand-Setup) | Multi-country brand hierarchy for LSC Product Management — Immunexis & Cordim across US/GB/FR/IT/ES/DE with `Country__c` metadata. |
@@ -135,13 +132,12 @@ Utilities and scripts for LSC metadata, caching, and custom scripting.
 
 ## 🧑‍💻 Claude Code & Developer Tooling
 
-Agentic-coding setups and learning repos.
+Agentic-coding setups.
 
 | Repo | Description |
 |------|-------------|
 | [gstack](https://github.com/afls-ideas/gstack) | Garry Tan's exact Claude Code setup — 15 opinionated tools acting as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA. |
-| [Learn-262-Features](https://github.com/afls-ideas/Learn-262-Features) | Learning Claude Code 262 features. |
 
 ---
 
-<sub>Index of 51 repositories across the <a href="https://github.com/afls-ideas">afls-ideas</a> account. To add a repo, drop it in the matching category above.</sub>
+<sub>Index of 47 repositories across the <a href="https://github.com/afls-ideas">afls-ideas</a> account. To add a repo, drop it in the matching category above.</sub>
