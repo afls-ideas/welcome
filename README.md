@@ -1,6 +1,6 @@
 # 🧬 AFLS Ideas — Repository Index
 
-A table of contents for the [**afls-ideas**](https://github.com/afls-ideas) account: a collection of demos, starter kits, LWCs, and how-to guides for **Agentforce for Life Sciences Cloud (AFLS / LSC)**.
+A table of contents for the [**afls-ideas**](https://github.com/afls-ideas) account: a collection of demos, starter kits, LWCs, and how-to guides for **Agentforce for Life Sciences Cloud (LSC)**.
 
 The repos here accumulate faster than anyone can catalog them, so this page is the front door — browse by category below to find the sample, component, or guide you're looking for.
 
